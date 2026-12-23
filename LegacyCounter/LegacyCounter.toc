@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Legacy Counter
+## Notes: Classic-style manual counter for WoW Forever 1.60.1
+## Author: Custom
+## Version: 1.0.0
+## SavedVariables: LegacyCounterDB
+
+LegacyCounter.lua
